@@ -1,0 +1,5 @@
+flask
+requests
+pycryptodome
+curl_cffi
+gunicorn
